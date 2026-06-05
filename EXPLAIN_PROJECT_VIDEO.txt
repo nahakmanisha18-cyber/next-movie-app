@@ -1,0 +1,12 @@
+# Project Demo Video
+
+Watch the complete project explanation video here:
+
+https://drive.google.com/your-video-link
+
+This video demonstrates:
+- Project Overview
+- Features
+- Search Functionality
+- Tech Stack
+- Code Structure

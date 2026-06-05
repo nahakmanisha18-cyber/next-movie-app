@@ -1,0 +1,46 @@
+.form-control {
+    background-color: #252525;
+    color: white;
+    border: 1px solid #444;
+}
+
+.form-control:focus {
+    background-color: #252525;
+    color: white;
+    border-color: #e50914;
+    box-shadow: none;
+}
+
+.form-select {
+    background-color: #252525;
+    color: white;
+    border: 1px solid #444;
+}
+
+.form-select:focus {
+    border-color: #e50914;
+    box-shadow: none;
+}
+.form-control::placeholder {
+    color: #bdbdbd;
+    opacity: 1;
+}
+
+.error-message {
+    color: #e50914;
+    font-size: 14px;
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+
+.form-control.is-invalid,
+.form-select.is-invalid {
+    border: 2px solid #e50914;
+    background-image: none ;
+}
+
+.form-control.is-invalid:focus,
+.form-select.is-invalid:focus {
+    border-color: #e50914;
+    box-shadow: 0 0 5px rgba(229, 9, 20, 0.4);
+}

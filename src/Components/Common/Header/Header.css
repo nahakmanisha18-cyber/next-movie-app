@@ -1,0 +1,64 @@
+.header-navbar {
+    background: #0f0f0f4e;
+    padding: 15px 30px;
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    backdrop-filter: blur(8px);
+}
+.logo {
+    color: #e50914;
+    font-size: 30px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.logo:hover {
+    color: #ff2d3d;
+}
+
+.search-box {
+    width: 280px;
+    background: #1c1c1ce8 !important;
+    color: white !important;
+    border: 1px solid #333 !important;
+    border-radius: 30px !important;
+    padding: 10px 20px !important;
+}
+
+.search-box::placeholder {
+    color: #ffffff !important;
+}
+
+.search-box:focus {
+    box-shadow: none !important;
+    border-color: #e50914 !important;
+}
+.search-btn {
+    background: #e5091400 !important;
+    border: 2px solid #e50914 !important;
+    border-radius: 30px !important;
+    padding: 10px 20px !important;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 13px;
+}
+.search-btn:hover{
+    background: #e50914 !important;
+    transition: 0.2s;
+}
+.add-btn {
+    background: #e50914 !important;
+    border: none !important;
+    border-radius: 20px !important;
+    padding: 10px 20px !important;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.add-btn:hover {
+    background: #ff2d3d !important;
+}
